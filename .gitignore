@@ -1,0 +1,14 @@
+# Multica 平台运行时文件（每次 run 自动生成，不入库）
+.multica/
+.agent_context/
+.remember/
+.claude/
+CLAUDE.md
+
+# 临时与本地产物
+*.tmp
+reply.md
+
+# Python
+__pycache__/
+*.pyc
